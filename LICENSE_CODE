@@ -20,4 +20,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE  
 SOFTWARE.
 
+Third-Party Notices
 
+The portion of the Software at src/MOF_ChemUnity/utils/DocProcessor.py contains code from Eunomia (https://github.com/AI4ChemS/Eunomia), copyright (c) 2023, Mehrad Ansari, which is licensed under the same terms as above.
