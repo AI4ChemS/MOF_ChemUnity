@@ -22,4 +22,7 @@ SOFTWARE.
 
 Third-Party Notices
 
-The portion of the Software at src/MOF_ChemUnity/utils/DocProcessor.py contains code from Eunomia (https://github.com/AI4ChemS/Eunomia), copyright (c) 2023, Mehrad Ansari, which is licensed under the same terms as above.
+The portion of the Software at src/MOF_ChemUnity/utils/DocProcessor.py contains
+code from Eunomia (https://github.com/AI4ChemS/Eunomia), 
+copyright (c) 2023, Mehrad Ansari, Seyed Mohamad Moosavi, and Governing Council of the University of Toronto. 
+Eunomia is licensed under the same terms as above.
